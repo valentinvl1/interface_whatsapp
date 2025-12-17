@@ -24,3 +24,41 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Hide Next.js Dev Tools Indicator */
+[data-nextjs-toast] {
+  display: none !important;
+}
+
+nextjs-portal {
+  display: none !important;
+}
+
+/* Custom Scrollbar for Chat Input */
+.scrollbar-transparent-track::-webkit-scrollbar {
+  width: 6px;
+  background: transparent;
+  /* Ensure the scrollbar container itself is transparent */
+}
+
+.scrollbar-transparent-track::-webkit-scrollbar-track {
+  background: transparent;
+  background-color: transparent;
+}
+
+.scrollbar-transparent-track::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  /* Creates padding around thumb */
+  background-clip: content-box;
+}
+
+.scrollbar-transparent-track::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.scrollbar-transparent-track {
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+  scrollbar-width: thin;
+}
